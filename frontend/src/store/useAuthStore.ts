@@ -19,7 +19,7 @@ interface useAuthStore {
 export const useAuthStore = create<useAuthStore>((set) => ({
   authUser: null,
   isSigningUp: false,
-  isLoggingIn: false,
+  isLoggingIng: false,
   isUpdatingProfile: false,
   isCheckingAuth: true,
   onlineUsers: [],
